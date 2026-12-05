@@ -1,0 +1,54 @@
+\begin{graphicspathcontext}{{./chapters/ai-health/imgs/},{./chapters/ai-health/imgs/auto/},{./chapters/ai/imgs/},{./chapters/ai/imgs/auto/},\old}
+
+\begin{frame}[t]{{L'IA en santé :} données de santé et confidentialité}
+	\footnotesize
+	\begin{columns}
+		\begin{column}{.5\linewidth}
+			\alertbox*{Les données de santé sont parmi les plus sensibles}
+			\vspace{.2cm}
+			\begin{rightanchorblock}{RGPD (art. 9)}{1}
+				Données de santé = catégorie particulière. Traitement soumis à des conditions strictes et au consentement explicite
+			\end{rightanchorblock}
+			\begin{rightanchorblock}{Certification HDS}{2}
+				Hébergement des Données de Santé : certification obligatoire en France pour tout hébergement de données patients
+			\end{rightanchorblock}
+		\end{column}
+		\begin{column}{.5\linewidth}
+			\begin{rightanchorblock}{Souveraineté numérique}{3}
+				Où les données sont-elles hébergées ? Le CLOUD Act américain permet l'accès aux données même hébergées en Europe
+			\end{rightanchorblock}
+			\begin{rightanchorblock}{Limites de l'anonymisation}{4}
+				La ré-identification reste possible même sur des données « anonymisées » --- problème de désanonymisation
+			\end{rightanchorblock}
+		\end{column}
+	\end{columns}
+	\normalsize
+\end{frame}
+
+\begin{frame}[t]{{L'IA en santé :} l'EU AI Act et le secteur médical}
+	\begin{columns}
+		\begin{column}{.45\linewidth}
+			\alertbox{La majorité des IA médicales sont classées \Emph{Risque Élevé} par l'EU AI Act}
+			\vspace{.3cm}
+			\begin{rightanchorblock}{Exigences}{1}
+			Évaluation de conformité, journalisation, supervision humaine, transparence sur les données d'entraînement
+			\end{rightanchorblock}
+		\end{column}
+		\begin{column}{.55\linewidth}
+			\begin{stabularx}{X|X}
+			\tabularhead{Catégorie IA}{Exemples en santé} \\
+			\textbf{Interdit} & Évaluation du risque de récidive psychiatrique \\
+			\hline
+			\textbf{Risque Élevé} & Diagnostic assisté, priorisation aux urgences \\
+			\hline
+			\textbf{Risque Limité} & Chatbots de santé généralistes, information patient \\
+			\hline
+			\textbf{Risque Minimal} & Rappels médicaments, calcul d'IMC \\
+			\end{stabularx}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\end{graphicspathcontext}
+
+\endinput

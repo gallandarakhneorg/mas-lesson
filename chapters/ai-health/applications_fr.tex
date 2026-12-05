@@ -1,0 +1,98 @@
+\begin{graphicspathcontext}{{./chapters/ai-health/imgs/},{./chapters/ai-health/imgs/auto/},{./chapters/ai/imgs/},{./chapters/ai/imgs/auto/},\old}
+
+\figureslide{{L'IA en santé :} vue d'ensemble des applications}{ai_health_applications}
+
+\begin{frame}[t]{{L'IA en santé :} de nouvelles perspectives}
+	\alertbox{L'essor de l'IA générative et des LLMs ouvre aujourd'hui de nouvelles voies}
+	\vspace{.25cm}
+	\begin{rightarrowsequence}
+	\arrow{Assistance au diagnostic}
+	\arrow[bg=CIADlightgray,fg=black]{Analyse d'images médicales, aide à la décision clinique, interprétation d'examens}
+	\end{rightarrowsequence}
+	\vspace{.2cm}
+	\begin{rightarrowsequence}
+	\arrow{Support thérapeutique}
+	\arrow[bg=CIADlightgray,fg=black]{Agents conversationnels pour le suivi des patients et l'observance}
+	\end{rightarrowsequence}
+	\vspace{.2cm}
+	\begin{rightarrowsequence}
+	\arrow{Optimisation organisationnelle}
+	\arrow[bg=CIADlightgray,fg=black]{Planification, gestion des flux patients, logistique médicale}
+	\end{rightarrowsequence}
+	\vspace{.2cm}
+	\begin{rightarrowsequence}
+	\arrow{Recherche biomédicale}
+	\arrow[bg=CIADlightgray,fg=black]{Découverte de médicaments, médecine de précision, génomique}
+	\end{rightarrowsequence}
+\end{frame}
+
+\begin{frame}[t]{{L'IA en santé :} assistance au diagnostic}
+	\footnotesize
+	\alertbox*{Plus de 500 outils d'IA approuvés par la FDA pour la radiologie (2024)}
+	\begin{columns}
+		\begin{column}{.48\linewidth}
+			\begin{rightanchorblock}{Imagerie médicale}{1}
+			Radiologie, IRM, scanner : détection de tumeurs, fractures, pathologies pulmonaires
+			\end{rightanchorblock}
+			\begin{rightanchorblock}{Anatomopathologie}{2}
+			Analyse de lames numérisées pour la détection de cellules cancéreuses
+			\end{rightanchorblock}
+			\begin{rightanchorblock}{Cardiologie}{3}
+			Interprétation automatique des ECG, détection de fibrillations atriales
+			\end{rightanchorblock}
+		\end{column}
+		\begin{column}{.52\linewidth}
+			\vspace{.1cm}
+			\begin{rightarrowsequence}
+			\arrow{Dermatologie}
+			\arrow[bg=CIADlightgray,fg=black]{Détection de mélanomes à partir de photos cutanées (Google DermAssist)}
+			\end{rightarrowsequence}
+			\vspace{.2cm}
+			\begin{rightarrowsequence}
+			\arrow{Ophtalmologie}
+			\arrow[bg=CIADlightgray,fg=black]{Dépistage de la rétinopathie diabétique — performances comparables à l'expert}
+			\end{rightarrowsequence}
+		\end{column}
+	\end{columns}
+	\normalsize
+\end{frame}
+
+\begin{frame}[t]{{L'IA en santé :} utilisation thérapeutique des LLMs}
+	\footnotesize
+	\begin{columns}
+		\begin{column}{.55\linewidth}
+			\begin{rightanchorblock}{Arrêt du tabac}{1}
+			Étude (2024) : les agents conversationnels IA améliorent les taux d'abstinence à 3 mois vs. interventions classiques, avec une disponibilité 24h/24
+			\end{rightanchorblock}
+			\begin{rightanchorblock}{Santé mentale}{2}
+			\textit{Woebot}, \textit{Wysa} : suivi de l'anxiété et de la dépression, TCC numérique, détection de signaux de crise
+			\end{rightanchorblock}
+			\begin{rightanchorblock}{Observance thérapeutique}{3}
+			Rappels personnalisés, explication des traitements, suivi des effets indésirables, éducation thérapeutique
+			\end{rightanchorblock}
+		\end{column}
+		\begin{column}{.45\linewidth}
+			\alertbox{Les agents conversationnels \Emph{complètent} la prise en charge --- ils ne remplacent pas le médecin}
+			\vspace{.3cm}
+			\alertbox*{Enjeu clé : validation clinique et encadrement réglementaire (dispositif médical logiciel)}
+		\end{column}
+	\end{columns}
+	\normalsize
+\end{frame}
+
+\begin{frame}[t]{{L'IA en santé :} optimisation et planification}
+	\begin{stabularx}{X|X|X}
+	\tabularhead{Domaine}{Problème}{Apport de l'IA} \\
+	Planning du personnel & Plannings infirmiers multi-contraintes & Optimisation combinatoire, saisie en langage naturel \\
+	\hline
+	Blocs opératoires & Ordonnancement des interventions & Minimisation des annulations, prédiction des durées \\
+	\hline
+	Flux patients & Anticipation des admissions aux urgences & Modèles prédictifs pour les pics d'activité \\
+	\hline
+	Logistique médicale & Approvisionnement en médicaments & Prévision des stocks, réduction des ruptures \\
+	\end{stabularx}
+\end{frame}
+
+\end{graphicspathcontext}
+
+\endinput
