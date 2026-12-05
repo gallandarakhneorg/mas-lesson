@@ -1,0 +1,35 @@
+\begin{graphicspathcontext}{{./chapters/ai/llm/imgs/},{./chapters/ai/llm/imgs/auto/},\old}
+
+\begin{frame}[t]{{Prompt :} bien demander pour bien recevoir}
+	\begin{columns}[T]
+		\begin{column}{.5\linewidth}
+			\vspace{.35cm}
+			Un ``bon'' prompt est composé de : \\[.1cm]
+			\begin{itemize}
+			  \item[\circletter{blue}{C}] \textbf{Contexte}\\
+			  {\smaller Qui je suis, pour qui, dans quel but} \\[.6cm]
+			  \item[\circletter{orange}{T}] \textbf{Tâche}\\
+			  {\smaller Ce qu'il faut faire, précisément} \\[.55cm]
+			  \item[\circletter{green}{C}] \textbf{Contraintes}\\
+			  {\smaller Format, longueur, ton, éléments obligatoires} \\[.55cm]
+			  \item[\circletter{magenta}{E}] \textbf{Exemples}\\
+			  {\smaller Un modèle à imiter (facultatif)}
+			\end{itemize}
+		\end{column}
+		\begin{column}{.5\linewidth}
+			\begin{example}
+				\begin{itemize}
+				  \item[\circletter{blue}{C}] \texttt{Je suis gestionnaire de scolarité et j'écris aux enseignants du département.}
+				  \item[\circletter{orange}{T}] \texttt{Rédige un mail annonçant la réunion pédagogique du 12 décembre à 14 h, salle A201.}
+				  \item[\circletter{green}{C}] \texttt{Ton cordial, 120 mots maximum, avec un objet. Termine par une demande de confirmation.}
+				  \item[\circletter{magenta}{E}] \texttt{Inspire-toi du style de ce mail précédent : [...]}
+				\end{itemize}
+			\end{example}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\end{graphicspathcontext}
+
+\endinput
+

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350">
+  <style>
+    .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 26px; fill: #1a1a1a; }
+  </style>
+  
+  <!-- Row 1 -->
+  <circle cx="16" cy="20" r="14" fill="#1fba86" />
+  <circle cx="58" cy="20" r="14" fill="#1fba86" />
+  <circle cx="100" cy="20" r="14" fill="#1fba86" />
+  <circle cx="142" cy="20" r="14" fill="#1fba86" />
+  <circle cx="184" cy="20" r="14" fill="#1fba86" />
+  <text x="275" y="30" class="label">Information synthesis</text>
+
+  <!-- Row 2 -->
+  <circle cx="16" cy="72" r="14" fill="#1fba86" />
+  <circle cx="58" cy="72" r="14" fill="#1fba86" />
+  <circle cx="100" cy="72" r="14" fill="#1fba86" />
+  <circle cx="142" cy="72" r="14" fill="#1fba86" />
+  <circle cx="184" cy="72" r="14" fill="#1fba86" />
+  <text x="275" y="82" class="label">Writing assistance</text>
+
+  <!-- Row 3 -->
+  <circle cx="16" cy="124" r="14" fill="#1fba86" />
+  <circle cx="58" cy="124" r="14" fill="#1fba86" />
+  <circle cx="100" cy="124" r="14" fill="#1fba86" />
+  <circle cx="142" cy="124" r="14" fill="#1fba86" />
+  <circle cx="184" cy="124" r="14" fill="#e6e6e6" />
+  <text x="275" y="134" class="label">Translation</text>
+
+  <!-- Row 4 -->
+  <circle cx="16" cy="176" r="14" fill="#1fba86" />
+  <circle cx="58" cy="176" r="14" fill="#1fba86" />
+  <circle cx="100" cy="176" r="14" fill="#1fba86" />
+  <circle cx="142" cy="176" r="14" fill="#1fba86" />
+  <circle cx="184" cy="176" r="14" fill="#e6e6e6" />
+  <text x="275" y="186" class="label">Organization, formatting</text>
+
+  <!-- Row 5 -->
+  <circle cx="16" cy="228" r="14" fill="#ff7f32" />
+  <circle cx="58" cy="228" r="14" fill="#ff7f32" />
+  <circle cx="100" cy="228" r="14" fill="#ff7f32" />
+  <circle cx="142" cy="228" r="14" fill="#e6e6e6" />
+  <circle cx="184" cy="228" r="14" fill="#e6e6e6" />
+  <text x="275" y="238" class="label">Data analysis</text>
+
+  <!-- Row 6 -->
+  <circle cx="16" cy="280" r="14" fill="#ef5b61" />
+  <circle cx="58" cy="280" r="14" fill="#ef5b61" />
+  <circle cx="100" cy="280" r="14" fill="#e6e6e6" />
+  <circle cx="142" cy="280" r="14" fill="#e6e6e6" />
+  <circle cx="184" cy="280" r="14" fill="#e6e6e6" />
+  <text x="275" y="290" class="label">Constraint-based scheduling</text>
+
+  <!-- Row 7 -->
+  <circle cx="16" cy="332" r="14" fill="#ef5b61" />
+  <circle cx="58" cy="332" r="14" fill="#ef5b61" />
+  <circle cx="100" cy="332" r="14" fill="#e6e6e6" />
+  <circle cx="142" cy="332" r="14" fill="#e6e6e6" />
+  <circle cx="184" cy="332" r="14" fill="#e6e6e6" />
+  <text x="275" y="342" class="label">Fact-checking</text>
+</svg>

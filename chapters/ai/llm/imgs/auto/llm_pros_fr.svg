@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="676.85059"
+   height="345.12613"
+   viewBox="0 0 676.85059 345.12613"
+   version="1.1"
+   id="svg35"
+   sodipodi:docname="llm_pros.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs35" />
+  <sodipodi:namedview
+     id="namedview35"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.1458333"
+     inkscape:cx="250.47273"
+     inkscape:cy="192.43636"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg35" />
+  <g
+     id="g42"
+     transform="translate(-9,-5.2117901)">
+    <g
+       id="g35"
+       transform="translate(0,-8.7882099)">
+      <circle
+         cx="25"
+         cy="30"
+         r="16"
+         fill="#25b68b"
+         id="circle1" />
+      <circle
+         cx="75"
+         cy="30"
+         r="16"
+         fill="#25b68b"
+         id="circle2" />
+      <circle
+         cx="125"
+         cy="30"
+         r="16"
+         fill="#25b68b"
+         id="circle3" />
+      <circle
+         cx="175"
+         cy="30"
+         r="16"
+         fill="#25b68b"
+         id="circle4" />
+      <circle
+         cx="225"
+         cy="30"
+         r="16"
+         fill="#25b68b"
+         id="circle5" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:32px;line-height:1.25;font-family:Arimo;-inkscape-font-specification:Arimo;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start"
+       x="285.38181"
+       y="29.672728"
+       id="text35"><tspan
+         sodipodi:role="line"
+         id="tspan35"
+         x="285.38181"
+         y="29.672728"
+         style="font-size:32px">Synthèse d'information</tspan></text>
+  </g>
+  <g
+     id="g43"
+     transform="translate(-9,-5.2407173)">
+    <g
+       id="g36"
+       transform="translate(0,-6.5715942)">
+      <circle
+         cx="25"
+         cy="80"
+         r="16"
+         fill="#25b68b"
+         id="circle6" />
+      <circle
+         cx="75"
+         cy="80"
+         r="16"
+         fill="#25b68b"
+         id="circle7" />
+      <circle
+         cx="125"
+         cy="80"
+         r="16"
+         fill="#25b68b"
+         id="circle8" />
+      <circle
+         cx="175"
+         cy="80"
+         r="16"
+         fill="#25b68b"
+         id="circle9" />
+      <circle
+         cx="225"
+         cy="80"
+         r="16"
+         fill="#25b68b"
+         id="circle10" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:32px;line-height:1.25;font-family:Arimo;-inkscape-font-specification:Arimo;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start"
+       x="286.77243"
+       y="85.053406"
+       id="text35-6"
+       inkscape:transform-center-x="52.363636"
+       inkscape:transform-center-y="-70.690909"><tspan
+         sodipodi:role="line"
+         id="tspan35-7"
+         x="286.77243"
+         y="85.053406"
+         style="font-size:32px">Aide à la rédaction</tspan></text>
+  </g>
+  <g
+     id="g44"
+     transform="translate(-9,-9.624623)">
+    <g
+       id="g37">
+      <circle
+         cx="25"
+         cy="130"
+         r="16"
+         fill="#25b68b"
+         id="circle11" />
+      <circle
+         cx="75"
+         cy="130"
+         r="16"
+         fill="#25b68b"
+         id="circle12" />
+      <circle
+         cx="125"
+         cy="130"
+         r="16"
+         fill="#25b68b"
+         id="circle13" />
+      <circle
+         cx="175"
+         cy="130"
+         r="16"
+         fill="#25b68b"
+         id="circle14" />
+      <circle
+         cx="225"
+         cy="130"
+         r="16"
+         fill="#e8e8e8"
+         id="circle15" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:32px;line-height:1.25;font-family:Arimo;-inkscape-font-specification:Arimo;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start"
+       x="286.11618"
+       y="141.4375"
+       id="text35-6-3"
+       inkscape:transform-center-x="52.363636"
+       inkscape:transform-center-y="-70.690909"><tspan
+         sodipodi:role="line"
+         id="tspan35-7-5"
+         x="286.11618"
+         y="141.4375"
+         style="font-size:32px">Traduction</tspan></text>
+  </g>
+  <g
+     id="g45"
+     transform="translate(-9,-12.707808)">
+    <g
+       id="g38"
+       transform="translate(0,5.270874)">
+      <circle
+         cx="25"
+         cy="180"
+         r="16"
+         fill="#25b68b"
+         id="circle16" />
+      <circle
+         cx="75"
+         cy="180"
+         r="16"
+         fill="#25b68b"
+         id="circle17" />
+      <circle
+         cx="125"
+         cy="180"
+         r="16"
+         fill="#25b68b"
+         id="circle18" />
+      <circle
+         cx="175"
+         cy="180"
+         r="16"
+         fill="#25b68b"
+         id="circle19" />
+      <circle
+         cx="225"
+         cy="180"
+         r="16"
+         fill="#e8e8e8"
+         id="circle20" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:32px;line-height:1.25;font-family:Arimo;-inkscape-font-specification:Arimo;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start"
+       x="285.31931"
+       y="193.54431"
+       id="text35-6-3-2"
+       inkscape:transform-center-x="52.363636"
+       inkscape:transform-center-y="-70.690909"><tspan
+         sodipodi:role="line"
+         id="tspan35-7-5-9"
+         x="285.31931"
+         y="193.54431"
+         style="font-size:32px">Organisation, mise en forme</tspan></text>
+  </g>
+  <g
+     id="g46"
+     transform="translate(-9,-12.096261)">
+    <g
+       id="g39"
+       transform="translate(0,6.8470154)">
+      <circle
+         cx="25"
+         cy="230"
+         r="16"
+         fill="#ff7a2f"
+         id="circle21" />
+      <circle
+         cx="75"
+         cy="230"
+         r="16"
+         fill="#ff7a2f"
+         id="circle22" />
+      <circle
+         cx="125"
+         cy="230"
+         r="16"
+         fill="#ff7a2f"
+         id="circle23" />
+      <circle
+         cx="175"
+         cy="230"
+         r="16"
+         fill="#e8e8e8"
+         id="circle24" />
+      <circle
+         cx="225"
+         cy="230"
+         r="16"
+         fill="#e8e8e8"
+         id="circle25" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:32px;line-height:1.25;font-family:Arimo;-inkscape-font-specification:Arimo;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start"
+       x="286.77243"
+       y="245.30795"
+       id="text35-6-3-2-2"
+       inkscape:transform-center-x="52.363636"
+       inkscape:transform-center-y="-70.690909"><tspan
+         sodipodi:role="line"
+         id="tspan35-7-5-9-7"
+         x="286.77243"
+         y="245.30795"
+         style="font-size:32px">Analyse de données</tspan></text>
+  </g>
+  <g
+     id="g47"
+     transform="translate(-9,-6.4960668)">
+    <g
+       id="g40"
+       transform="translate(0,3.4345093)">
+      <circle
+         cx="25"
+         cy="280"
+         r="16"
+         fill="#f05a5a"
+         id="circle26" />
+      <circle
+         cx="75"
+         cy="280"
+         r="16"
+         fill="#f05a5a"
+         id="circle27" />
+      <circle
+         cx="125"
+         cy="280"
+         r="16"
+         fill="#e8e8e8"
+         id="circle28" />
+      <circle
+         cx="175"
+         cy="280"
+         r="16"
+         fill="#e8e8e8"
+         id="circle29" />
+      <circle
+         cx="225"
+         cy="280"
+         r="16"
+         fill="#e8e8e8"
+         id="circle30" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:32px;line-height:1.25;font-family:Arimo;-inkscape-font-specification:Arimo;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start"
+       x="284.20993"
+       y="291.70795"
+       id="text35-6-3-2-2-9"
+       inkscape:transform-center-x="52.363636"
+       inkscape:transform-center-y="-70.690909"><tspan
+         sodipodi:role="line"
+         id="tspan35-7-5-9-7-3"
+         x="284.20993"
+         y="291.70795"
+         style="font-size:32px">Plannings sous contraintes</tspan></text>
+  </g>
+  <g
+     id="g48"
+     transform="translate(-9,-5.2117901)">
+    <g
+       id="g41"
+       transform="translate(0,4.3379211)">
+      <circle
+         cx="25"
+         cy="330"
+         r="16"
+         fill="#f05a5a"
+         id="circle31" />
+      <circle
+         cx="75"
+         cy="330"
+         r="16"
+         fill="#f05a5a"
+         id="circle32" />
+      <circle
+         cx="125"
+         cy="330"
+         r="16"
+         fill="#e8e8e8"
+         id="circle33" />
+      <circle
+         cx="175"
+         cy="330"
+         r="16"
+         fill="#e8e8e8"
+         id="circle34" />
+      <circle
+         cx="225"
+         cy="330"
+         r="16"
+         fill="#e8e8e8"
+         id="circle35" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:32px;line-height:1.25;font-family:Arimo;-inkscape-font-specification:Arimo;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start"
+       x="284.20993"
+       y="342.79886"
+       id="text35-6-3-2-2-9-0"
+       inkscape:transform-center-x="52.363636"
+       inkscape:transform-center-y="-70.690909"><tspan
+         sodipodi:role="line"
+         id="tspan35-7-5-9-7-3-6"
+         x="284.20993"
+         y="342.79886"
+         style="font-size:32px">Recherche de faits précis</tspan></text>
+  </g>
+</svg>

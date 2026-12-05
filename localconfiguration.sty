@@ -83,5 +83,10 @@
 	}
 \fi
 
+\newcommand{\circletter}[3][white]{%
+	\tikz[baseline=(char.base)]{%
+		\node[shape=circle, fill=#2, inner sep=2pt] (char) {\color{#1}\textbf{#3}}; }%
+}
+
 \endinput
 

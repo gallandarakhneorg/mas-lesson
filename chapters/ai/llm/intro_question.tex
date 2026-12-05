@@ -1,0 +1,30 @@
+\begin{graphicspathcontext}{{./chapters/ai/llm/imgs/},{./chapters/ai/llm/imgs/auto/},\old}
+
+\begin{frame}[t]{{How does} a large language model work?}
+	\hiconbox{
+		Complete the sentence: \emph{\LARGE The cat eats the ...}
+	}{question}
+	\vspace{.25cm}
+	\only<2>{
+		\begin{block}{You just did exactly what an LLM does}
+			\begin{columns}
+				\begin{column}{.45\linewidth}
+					\begin{enumerate}
+						\item An LLM calculates, for each possible word, its probability of coming next
+						\item These probabilities come from its training on a huge corpus of texts
+						\item "The the cat eats" or "the mouse eats the cat" are rare in texts: therefore unlikely
+					\end{enumerate}
+				\end{column}
+				\begin{column}{.45\linewidth}
+					\centering
+					\includegraphics[width=\linewidth]{sentence_building}\\[0.3em]
+					{\tiny Illustrative values}
+				\end{column}
+			\end{columns}
+		\end{block}
+	}
+\end{frame}
+
+\end{graphicspathcontext}
+
+\endinput

@@ -1,0 +1,35 @@
+\begin{graphicspathcontext}{{./chapters/ai/llm/imgs/},{./chapters/ai/llm/imgs/auto/},\old}
+
+\begin{frame}[t]{{Prompt:} ask well to receive well}
+	\vspace{-.5cm}
+	\begin{columns}[T]
+		\begin{column}{.5\linewidth}
+			\vspace{.35cm}
+			A ``good'' prompt is composed of: \\[.1cm]
+			\begin{itemize}
+			  \item[\circletter{blue}{C}] \textbf{Context}\\
+			  {\smaller Who I am, for whom, for what purpose} \\[.6cm]
+			  \item[\circletter{orange}{T}] \textbf{Task}\\
+			  {\smaller What needs to be done, precisely} \\[1cm]
+			  \item[\circletter{green}{C}] \textbf{Constraints}\\
+			  {\smaller Format, length, tone, mandatory elements} \\[1cm]
+			  \item[\circletter{magenta}{E}] \textbf{Examples}\\
+			  {\smaller A model to imitate (optional)}
+			\end{itemize}
+		\end{column}
+		\begin{column}{.5\linewidth}
+			\begin{example}
+				\begin{itemize}
+				  \item[\circletter{blue}{C}] \texttt{I am a school administrator and I am writing to the teachers of the department.}
+				  \item[\circletter{orange}{T}] \texttt{Write an email announcing the pedagogical meeting on December 12 at 2 p.m., room A201.}
+				  \item[\circletter{green}{C}] \texttt{Cordial tone, 120 words maximum, with a subject line. End with a request for confirmation.}
+				  \item[\circletter{magenta}{E}] \texttt{Draw inspiration from the style of this previous email:}
+				\end{itemize}
+			\end{example}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\end{graphicspathcontext}
+
+\endinput

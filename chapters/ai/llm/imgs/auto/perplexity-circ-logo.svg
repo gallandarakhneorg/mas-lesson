@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="-1 15 715.04242 715.04242"
+   version="1.1"
+   id="svg13"
+   sodipodi:docname="perplexity-circ-logo.svg"
+   width="715.04242"
+   height="715.04242"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview13"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.60640654"
+     inkscape:cx="527.69879"
+     inkscape:cy="495.54215"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg13" />
+  <defs
+     id="defs10" />
+  <circle
+     style="fill:#20808d;stroke:none;stroke-width:1;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke;fill-opacity:1"
+     id="path14"
+     cx="356.52121"
+     cy="372.52121"
+     r="357.02121" />
+  <path
+     class="cls-1"
+     d="M 514.34709,96.591804 356.53789,254.55067 h 157.8092 V 96.591804 139.8377 Z M 356.52119,254.55067 198.69532,96.591804 V 254.55067 Z m -0.349,-181.193976 V 671.68573 M 514.34709,412.4763 356.53789,254.51743 v 226.45092 l 157.8092,157.95886 z m -315.63515,0 157.82595,-157.95887 V 480.96835 L 198.71194,638.92721 Z M 130.98442,254.51743 v 225.53681 h 67.7109 V 412.4763 L 356.52119,254.51743 Z m 225.53677,0 157.8093,157.95887 v 67.57794 h 67.7275 V 254.51743 Z"
+     id="path1"
+     style="fill:none;stroke:#ffffff;stroke-width:16.6203;stroke-miterlimit:10" />
+</svg>

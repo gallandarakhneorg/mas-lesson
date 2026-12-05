@@ -1,0 +1,48 @@
+\begin{graphicspathcontext}{{./chapters/ai/llm/imgs/},{./chapters/ai/llm/imgs/auto/},\old}
+
+\resolvepicturename{question}
+\addiconboxpicture{question}{\resolvedfilename}
+
+\resolvepicturename{corpus}
+\addfancyboxpicture{llm-corpus}{\resolvedfilename}
+
+\resolvepicturename{training}
+\addfancyboxpicture{llm-training}{\resolvedfilename}
+
+\resolvepicturename{refinement}
+\addfancyboxpicture{llm-refinement}{\resolvedfilename}
+
+\resolvepicturename{chatbot}
+\addfancyboxpicture{llm-chatbot}{\resolvedfilename}
+
+\resolvepicturename{info-icon}
+\addiconboxpicture{llm-info}{\resolvedfilename}
+
+\end{graphicspathcontext}
+
+\newcommand{\genaitoolboxname}[1]{%
+	\large\textbf{#1}%
+}
+
+\newcommand{\genaitoolboxdesc}[1]{%
+	{\scriptsize{#1}}%
+}
+
+\newcommand{\genaitoolboxw}[6][2.2cm]{%
+	\begin{minipage}[t]{#6}%
+		\begin{beamercolorbox}[wd=\linewidth,rounded=false,sep=2pt]{block body}%
+			\parbox[c][\dimexpr#1-8pt\relax][c]{\linewidth}{%
+				\mbox{}\hspace{-.1cm}%
+				\raisebox{-.25\height}{\includegraphics[width=.75cm]{#2}}~\genaitoolboxname{#3} \\%
+				\textcolor{gray}{{\tiny #4}} \\%
+				\parbox{.98\linewidth}{\raggedright\scriptsize #5}%
+			}%
+		\end{beamercolorbox}%
+	\end{minipage}%
+}
+
+\newcommand{\genaitoolbox}[5][2.2cm]{%
+	\genaitoolboxw[#1]{#2}{#3}{#4}{#5}{.32\linewidth}%
+}
+
+\endinput

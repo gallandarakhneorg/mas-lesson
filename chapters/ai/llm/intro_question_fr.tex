@@ -1,0 +1,31 @@
+\begin{graphicspathcontext}{{./chapters/ai/llm/imgs/},{./chapters/ai/llm/imgs/auto/},\old}
+
+\begin{frame}[t]{{Comment fonctionne} un grand modèle de language ?}
+	\hiconbox{
+		Complétez la phrase : \emph{\LARGE Le chat mange la ...}
+	}{question}
+	\vspace{.25cm}
+	\only<2>{
+		\begin{block}{Vous venez de faire exactement comme un LLM}
+			\begin{columns}
+				\begin{column}{.45\linewidth}
+					\begin{enumerate}
+						\item Un LLM calcule, pour chaque mot possible, sa probabilité de venir ensuite
+						\item Ces probabilités viennent de son entraînement sur un immense corpus de textes
+						\item "Le le chat mange" ou "la souris mange le chat" sont rares dans les textes : donc peu probables
+					\end{enumerate}
+				\end{column}
+				\begin{column}{.45\linewidth}
+					\centering
+					\includegraphics[width=\linewidth]{sentence_building_fr}\\[0.3em]
+					{\tiny Valeurs illustratives}
+				\end{column}
+			\end{columns}
+		\end{block}
+	}
+\end{frame}
+
+\end{graphicspathcontext}
+
+\endinput
+

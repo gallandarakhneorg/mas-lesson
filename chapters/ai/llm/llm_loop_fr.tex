@@ -1,0 +1,43 @@
+\begin{graphicspathcontext}{{./chapters/ai/llm/imgs/},{./chapters/ai/llm/imgs/auto/},\old}
+
+\begin{frame}[t]{Mécanisme de génération d'un LLM}
+	\begin{center}
+		\begin{tikzpicture}[
+			  box/.style={rounded corners=4pt,draw=none,text=white,align=left,
+				      inner sep=6pt,minimum width=5.2cm,minimum height=1.8cm,font=\small},
+			  arrow/.style={->,thick}
+			]
+			\node[box,fill=blue] (ctx) at (0,0) {\textbf{1. Contexte}\\ Votre prompt + le texte déjà écrit};
+			\node[box,fill=magenta] (prob) at (6,0) {\textbf{2. Probabilités}\\ Pour chaque token possible};
+			\node[box,fill=orange] (tirage) at (6,-3) {\textbf{3. Tirage}\\ Un token parmi les plus probables};
+			\node[box,fill=cyan] (ajout) at (0,-3) {\textbf{4. Ajout}\\ Le token rejoint le texte};
+
+			\draw[arrow] (ctx) -- (prob);
+			\draw[arrow] (prob) -- (tirage);
+			\draw[arrow] (tirage) -- (ajout);
+			\draw[arrow] (ajout) -- (ctx);
+
+			\node[circle,fill=black!85,text=white,minimum size=1cm] at (3,-1.5)
+			  {\Large\bfseries $\circlearrowright$};
+		\end{tikzpicture}
+	\end{center}
+	\begin{columns}
+		\begin{column}{.6\linewidth}
+			\begin{example}[le texte grandit token par token]
+			\smaller
+			La capitale de l'Ouzbékistan est \alert{Tachkent} \\
+			La capitale de l'Ouzbékistan est Tachkent\alert{,} \\
+			La capitale de l'Ouzbékistan est Tachkent, \alert{une} \\
+			La capitale de l'Ouzbékistan est Tachkent, une \alert{ville}
+			\end{example}
+		\end{column}
+		\begin{column}{.4\linewidth}
+		Le tirage au sort explique qu'une même question puisse donner des réponses différentes
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\end{graphicspathcontext}
+
+\endinput
+
