@@ -1,5 +1,5 @@
 ```latex
-\documentclass[french,partsectioncirclenumberstyle,nocarnotlogo,noutbmlogo]{ciadbeamer}
+\documentclass[english,partsectioncirclenumberstyle,nocarnotlogo,noutbmlogo]{ciadbeamer}
 
 \usepackage{localconfiguration}
 
