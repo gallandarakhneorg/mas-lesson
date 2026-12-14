@@ -4,7 +4,7 @@
    font-family="Helvetica, Arial, sans-serif"
    version="1.1"
    id="svg21"
-   sodipodi:docname="ciad-staff.svg"
+   sodipodi:docname="ciad-staff_fr.svg"
    width="842"
    height="451.03928"
    inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
@@ -23,15 +23,15 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="2.9765625"
-     inkscape:cx="421.12336"
-     inkscape:cy="249.78478"
-     inkscape:window-width="3840"
-     inkscape:window-height="2123"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="svg21" />
+     inkscape:zoom="0.6646693"
+     inkscape:cx="420.50987"
+     inkscape:cy="249.74826"
+     inkscape:window-width="1312"
+     inkscape:window-height="1266"
+     inkscape:window-x="26"
+     inkscape:window-y="23"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g5" />
   <!-- Carte 1 : Professeurs des universites -->
   <g
      transform="translate(31.67813,30.039287)"
@@ -42,7 +42,7 @@
        font-size="21px"
        fill="#22303c"
        id="text3-6"
-       style="text-align:center;text-anchor:middle">72 membres</text>
+       style="text-align:center;text-anchor:middle">73 membres</text>
   </g>
   <!-- Carte 2 : Maitres de conferences -->
   <!-- Carte 3 : Ingenieurs et techniciens -->
