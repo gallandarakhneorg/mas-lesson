@@ -1,0 +1,46 @@
+\begin{graphicspathcontext}{{./chapters/game-ai/imgs/},{./chapters/game-ai/imgs/auto/},\old}
+
+\begin{frame}{{Artificial Life} (ALife)}
+	\begin{definition}
+	Study of systems related to living things, their processes and their evolution, through simulation (computer models), robotics and biochemistry
+	\end{definition}
+	\vspace{.5cm}
+	\titlebox*[.3\linewidth]{Soft-ALife}{Software}
+	\hfill
+	\titlebox*[.3\linewidth]{Hard-ALife}{Hardware and robotics}
+	\hfill
+	\titlebox*[.3\linewidth]{Wet-ALife}{Biochemistry}
+	\vspace{.5cm}
+	\begin{description}
+	\item[Interest] in the \emph{how} (process) more than in the result of an action
+	\item[Bio-genetic and cognitive techniques] evolutionary algorithms, neural networks, cellular automata
+	\item[Examples] Conway's automaton, Boids \cite{Reynolds.99}, Tierra, evolved creatures \cite{Sims94}
+	\end{description}
+\end{frame}
+
+\begin{frame}[t]{{From ALife to multi-agent systems:} emergence}
+	\vspace{-.25cm}
+	\begin{columns}
+		\begin{column}{.5\linewidth}
+			\smaller
+			\begin{itemize}
+			\item Populations of simple programs \\
+				$\Rightarrow$ \Emph{no central controller}
+			\item Each entity reacts to its local situation and to the others
+			\item No coded rule dictates the global behavior: any higher-level behavior is said to be \emph{emergent}
+			\end{itemize}
+		\end{column}
+		\begin{column}{.5\linewidth}
+			\hiconbox*{\smaller Multi-agent systems are the natural computational approach for ALife simulation}{info-icon}
+		\end{column}
+	\end{columns}
+	\vspace{.25cm}
+	\begin{center}
+		\includegraphics[width=.7\linewidth]{emergence}
+	\end{center}
+\end{frame}
+
+\end{graphicspathcontext}
+
+\endinput
+

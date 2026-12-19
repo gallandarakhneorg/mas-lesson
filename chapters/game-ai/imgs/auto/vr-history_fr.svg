@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 1181.5 419.75"
+   width="1181.5"
+   height="419.75"
+   font-family="Helvetica, Arial, sans-serif"
+   lang="fr"
+   xml:lang="fr"
+   role="img"
+   aria-labelledby="t d"
+   version="1.1"
+   id="svg51"
+   sodipodi:docname="vr-history_fr.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:c2pa="http://c2pa.org/manifest">
+  <defs
+     id="defs51" />
+  <sodipodi:namedview
+     id="namedview51"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.74541667"
+     inkscape:cx="590.2739"
+     inkscape:cy="183.11906"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg51" />
+  <title
+     id="t">Brève histoire de la réalité virtuelle</title>
+  <desc
+     id="d">Frise chronologique du stéréoscope de 1838 aux casques de réalité mixte de 2023-2024.</desc>
+  <line
+     x1="20.75"
+     y1="187.75"
+     x2="1155.75"
+     y2="187.75"
+     stroke="#9ca3af"
+     stroke-width="4"
+     stroke-linecap="round"
+     id="line2" />
+  <path
+     d="m 1147.75,178.75 18,9 -18,9 z"
+     fill="#9ca3af"
+     id="path2" />
+  <line
+     x1="112.75"
+     y1="132.75"
+     x2="112.75"
+     y2="187.75"
+     stroke="#0f766e"
+     stroke-width="2"
+     id="line3" />
+  <rect
+     x="0.75"
+     y="0.75"
+     width="224"
+     height="132"
+     rx="10"
+     fill="#f0fdfa"
+     stroke="#0f766e"
+     stroke-width="1.5"
+     id="rect3" />
+  <text
+     x="14.75"
+     y="30.75"
+     font-size="22px"
+     font-weight="700"
+     fill="#0f766e"
+     id="text3">1838</text>
+  <text
+     x="14.75"
+     y="52.75"
+     font-size="15px"
+     font-weight="700"
+     fill="#111827"
+     id="text4">Stéréoscope</text>
+  <text
+     x="14.75"
+     y="74.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text5">Wheatstone montre que deux</text>
+  <text
+     x="14.75"
+     y="92.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text6">images légèrement différentes</text>
+  <text
+     x="14.75"
+     y="110.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text7">donnent l’illusion de relief.</text>
+  <circle
+     cx="112.75"
+     cy="187.75"
+     r="10"
+     fill="#0f766e"
+     stroke="#ffffff"
+     stroke-width="3"
+     id="circle7" />
+  <line
+     x1="232.25"
+     y1="187.75"
+     x2="232.25"
+     y2="242.75"
+     stroke="#0f766e"
+     stroke-width="2"
+     id="line7" />
+  <rect
+     x="120.25"
+     y="242.75"
+     width="224"
+     height="132"
+     rx="10"
+     fill="#f0fdfa"
+     stroke="#0f766e"
+     stroke-width="1.5"
+     id="rect7" />
+  <text
+     x="134.25"
+     y="272.75"
+     font-size="22px"
+     font-weight="700"
+     fill="#0f766e"
+     id="text8">1962</text>
+  <text
+     x="134.25"
+     y="294.75"
+     font-size="15px"
+     font-weight="700"
+     fill="#111827"
+     id="text9">Sensorama</text>
+  <text
+     x="134.25"
+     y="316.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text10">La cabine de Morton Heilig</text>
+  <text
+     x="134.25"
+     y="334.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text11">ajoute film 3D, son stéréo,</text>
+  <text
+     x="134.25"
+     y="352.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text12">vent et odeurs.</text>
+  <circle
+     cx="232.25"
+     cy="187.75"
+     r="10"
+     fill="#0f766e"
+     stroke="#ffffff"
+     stroke-width="3"
+     id="circle12" />
+  <line
+     x1="351.75"
+     y1="132.75"
+     x2="351.75"
+     y2="187.75"
+     stroke="#0f766e"
+     stroke-width="2"
+     id="line12" />
+  <rect
+     x="239.75"
+     y="0.75"
+     width="224"
+     height="132"
+     rx="10"
+     fill="#f0fdfa"
+     stroke="#0f766e"
+     stroke-width="1.5"
+     id="rect12" />
+  <text
+     x="253.75"
+     y="30.75"
+     font-size="22px"
+     font-weight="700"
+     fill="#0f766e"
+     id="text13">1968</text>
+  <text
+     x="253.75"
+     y="52.75"
+     font-size="15px"
+     font-weight="700"
+     fill="#111827"
+     id="text14">L’épée de Damoclès</text>
+  <text
+     x="253.75"
+     y="74.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text15">Ivan Sutherland crée le</text>
+  <text
+     x="253.75"
+     y="92.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text16">premier visiocasque avec suivi</text>
+  <text
+     x="253.75"
+     y="110.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text17">des mouvements de la tête.</text>
+  <circle
+     cx="351.75"
+     cy="187.75"
+     r="10"
+     fill="#0f766e"
+     stroke="#ffffff"
+     stroke-width="3"
+     id="circle17" />
+  <line
+     x1="471.25"
+     y1="187.75"
+     x2="471.25"
+     y2="242.75"
+     stroke="#b45309"
+     stroke-width="2"
+     id="line17" />
+  <rect
+     x="359.25"
+     y="242.75"
+     width="224"
+     height="132"
+     rx="10"
+     fill="#fffbeb"
+     stroke="#b45309"
+     stroke-width="1.5"
+     id="rect17" />
+  <text
+     x="373.25"
+     y="272.75"
+     font-size="22px"
+     font-weight="700"
+     fill="#b45309"
+     id="text18">1987</text>
+  <text
+     x="373.25"
+     y="294.75"
+     font-size="15px"
+     font-weight="700"
+     fill="#111827"
+     id="text19">Un nom est né</text>
+  <text
+     x="373.25"
+     y="316.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text20">VPL Research, de Jaron Lanier,</text>
+  <text
+     x="373.25"
+     y="334.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text21">popularise le terme et vend</text>
+  <text
+     x="373.25"
+     y="352.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text22">gants et lunettes de RV.</text>
+  <circle
+     cx="471.25"
+     cy="187.75"
+     r="10"
+     fill="#b45309"
+     stroke="#ffffff"
+     stroke-width="3"
+     id="circle22" />
+  <line
+     x1="590.75"
+     y1="132.75"
+     x2="590.75"
+     y2="187.75"
+     stroke="#b45309"
+     stroke-width="2"
+     id="line22" />
+  <rect
+     x="478.75"
+     y="0.75"
+     width="224"
+     height="132"
+     rx="10"
+     fill="#fffbeb"
+     stroke="#b45309"
+     stroke-width="1.5"
+     id="rect22" />
+  <text
+     x="492.75"
+     y="30.75"
+     font-size="22px"
+     font-weight="700"
+     fill="#b45309"
+     id="text23">1995</text>
+  <text
+     x="492.75"
+     y="52.75"
+     font-size="15px"
+     font-weight="700"
+     fill="#111827"
+     id="text24">Virtual Boy</text>
+  <text
+     x="492.75"
+     y="74.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text25">La console rouge et noire de</text>
+  <text
+     x="492.75"
+     y="92.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text26">Nintendo fait un flop : la</text>
+  <text
+     x="492.75"
+     y="110.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text27">première vague de RV retombe.</text>
+  <circle
+     cx="590.75"
+     cy="187.75"
+     r="10"
+     fill="#b45309"
+     stroke="#ffffff"
+     stroke-width="3"
+     id="circle27" />
+  <line
+     x1="710.25"
+     y1="187.75"
+     x2="710.25"
+     y2="242.75"
+     stroke="#4338ca"
+     stroke-width="2"
+     id="line27" />
+  <rect
+     x="598.25"
+     y="242.75"
+     width="224"
+     height="132"
+     rx="10"
+     fill="#eef2ff"
+     stroke="#4338ca"
+     stroke-width="1.5"
+     id="rect27" />
+  <text
+     x="612.25"
+     y="272.75"
+     font-size="22px"
+     font-weight="700"
+     fill="#4338ca"
+     id="text28">2012</text>
+  <text
+     x="612.25"
+     y="294.75"
+     font-size="15px"
+     font-weight="700"
+     fill="#111827"
+     id="text29">Oculus Rift</text>
+  <text
+     x="612.25"
+     y="316.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text30">Une campagne Kickstarter</text>
+  <text
+     x="612.25"
+     y="334.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text31">relance la RV avec un casque</text>
+  <text
+     x="612.25"
+     y="352.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text32">abordable à faible latence.</text>
+  <circle
+     cx="710.25"
+     cy="187.75"
+     r="10"
+     fill="#4338ca"
+     stroke="#ffffff"
+     stroke-width="3"
+     id="circle32" />
+  <line
+     x1="829.75"
+     y1="132.75"
+     x2="829.75"
+     y2="187.75"
+     stroke="#4338ca"
+     stroke-width="2"
+     id="line32" />
+  <rect
+     x="717.75"
+     y="0.75"
+     width="224"
+     height="132"
+     rx="10"
+     fill="#eef2ff"
+     stroke="#4338ca"
+     stroke-width="1.5"
+     id="rect32" />
+  <text
+     x="731.75"
+     y="30.75"
+     font-size="22px"
+     font-weight="700"
+     fill="#4338ca"
+     id="text33">2016</text>
+  <text
+     x="731.75"
+     y="52.75"
+     font-size="15px"
+     font-weight="700"
+     fill="#111827"
+     id="text34">RV grand public</text>
+  <text
+     x="731.75"
+     y="74.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text35">Oculus Rift, HTC Vive et</text>
+  <text
+     x="731.75"
+     y="92.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text36">PlayStation VR arrivent chez</text>
+  <text
+     x="731.75"
+     y="110.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text37">les particuliers.</text>
+  <circle
+     cx="829.75"
+     cy="187.75"
+     r="10"
+     fill="#4338ca"
+     stroke="#ffffff"
+     stroke-width="3"
+     id="circle37" />
+  <line
+     x1="949.25"
+     y1="187.75"
+     x2="949.25"
+     y2="242.75"
+     stroke="#4338ca"
+     stroke-width="2"
+     id="line37" />
+  <rect
+     x="837.25"
+     y="242.75"
+     width="224"
+     height="132"
+     rx="10"
+     fill="#eef2ff"
+     stroke="#4338ca"
+     stroke-width="1.5"
+     id="rect37" />
+  <text
+     x="851.25"
+     y="272.75"
+     font-size="22px"
+     font-weight="700"
+     fill="#4338ca"
+     id="text38">2019</text>
+  <text
+     x="851.25"
+     y="294.75"
+     font-size="15px"
+     font-weight="700"
+     fill="#111827"
+     id="text39">RV autonome</text>
+  <text
+     x="851.25"
+     y="316.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text40">L’Oculus Quest se passe de PC</text>
+  <text
+     x="851.25"
+     y="334.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text41">et de câbles, rendant la RV</text>
+  <text
+     x="851.25"
+     y="352.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text42">bien plus accessible.</text>
+  <circle
+     cx="949.25"
+     cy="187.75"
+     r="10"
+     fill="#4338ca"
+     stroke="#ffffff"
+     stroke-width="3"
+     id="circle42" />
+  <line
+     x1="1068.75"
+     y1="132.75"
+     x2="1068.75"
+     y2="187.75"
+     stroke="#4338ca"
+     stroke-width="2"
+     id="line42" />
+  <rect
+     x="956.75"
+     y="0.75"
+     width="224"
+     height="132"
+     rx="10"
+     fill="#eef2ff"
+     stroke="#4338ca"
+     stroke-width="1.5"
+     id="rect42" />
+  <text
+     x="970.75"
+     y="30.75"
+     font-size="22px"
+     font-weight="700"
+     fill="#4338ca"
+     id="text43">2023–24</text>
+  <text
+     x="970.75"
+     y="52.75"
+     font-size="15px"
+     font-weight="700"
+     fill="#111827"
+     id="text44">Réalité mixte</text>
+  <text
+     x="970.75"
+     y="74.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text45">Meta Quest 3 et Apple Vision</text>
+  <text
+     x="970.75"
+     y="92.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text46">Pro mêlent monde numérique</text>
+  <text
+     x="970.75"
+     y="110.75"
+     font-size="12.5px"
+     fill="#374151"
+     id="text47">et monde physique.</text>
+  <circle
+     cx="1068.75"
+     cy="187.75"
+     r="10"
+     fill="#4338ca"
+     stroke="#ffffff"
+     stroke-width="3"
+     id="circle47" />
+  <circle
+     cx="280.75"
+     cy="412.75"
+     r="7"
+     fill="#0f766e"
+     id="circle48" />
+  <text
+     x="294.75"
+     y="417.75"
+     font-size="13px"
+     fill="#374151"
+     id="text48">Fondations</text>
+  <circle
+     cx="510.75"
+     cy="412.75"
+     r="7"
+     fill="#b45309"
+     id="circle49" />
+  <text
+     x="524.75"
+     y="417.75"
+     font-size="13px"
+     fill="#374151"
+     id="text49">Premier essor et déclin</text>
+  <circle
+     cx="740.75"
+     cy="412.75"
+     r="7"
+     fill="#4338ca"
+     id="circle50" />
+  <text
+     x="754.75"
+     y="417.75"
+     font-size="13px"
+     fill="#374151"
+     id="text50">Renouveau moderne</text>
+  <metadata
+     id="metadata51">
+    <c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplYzczNDA3Zi0zMWQxLTQwMjItOGEyMy1kNjQ1ZmQzZGQyZmMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaH7OEbF3kHoWuhTSOnhpIGsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkMDZiOGM4Yy1hNWZjLTRkZjItODY0NC00M2Q0NmJjYjg3ZjRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoVFA5Qtd3yq39UFLDojhyXwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggfuA+WV6DQTNdGDDOZRHMF2MZVl8ZUU21nbTmDvkoRRukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAg7IfaAs9BGyAkLTSgRHYQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINtE4Ry6Oh3Jo1afJ/YwKR+GkOCiWcb7uU2ucsFu2qA2ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR8tZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmVjNzM0MDdmLTMxZDEtNDAyMi04YTIzLWQ2NDVmZDNkZDJmYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjExMzhmOTkxLWYxNzEtNDhiOC04MTRmLTQ0MjE1ZmQ4MGZkM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB+4D5ZXoNBM10YMM5lEcwXYxlWXxlRTbWdtOYO+ShFG6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg5Y2I2wW08ykJfh1MVybURJlMdjexQVpzjO3GtwZnteiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgghEEoM1A6KW/c/ph01iNYGmGvM3DsfwUMbBMAorXDiL90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKiHutIqFgK5R448uCh7OmlhXp+2FDPw05/NuwldftITyaVf5Nm3v4rfcfE8PxRfBHMip3Tmxs24lPqt5ShyvSA=</c2pa:manifest>
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Brève histoire de la réalité virtuelle</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

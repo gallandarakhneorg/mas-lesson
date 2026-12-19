@@ -1,0 +1,45 @@
+\begin{graphicspathcontext}{{./chapters/game-ai/imgs/},{./chapters/game-ai/imgs/auto/},\old}
+
+\begin{frame}{{Vie artificielle} (ALife)}
+	\begin{definition}
+	Étude des systèmes liés au vivant, à ses processus et à son évolution, par la simulation (modèles informatiques), la robotique et la biochimie
+	\end{definition}
+	\vspace{.5cm}
+	\titlebox*[.3\linewidth]{Soft-ALife}{Logiciel}
+	\hfill
+	\titlebox*[.3\linewidth]{Hard-ALife}{Matériel et robotique}
+	\hfill
+	\titlebox*[.3\linewidth]{Wet-ALife}{Biochimie}
+	\vspace{.5cm}
+	\begin{description}
+	\item[Intérêt] pour le \emph{comment} (processus) plus que pour le résultat d'une action
+	\item[Techniques bio-génétiques et cognitives] algorithmes évolutionnaires, réseaux de neurones, automates cellulaires
+	\item[Exemples] automate de Conway, Boids \cite{Reynolds.99}, Tierra, créatures évoluées \cite{Sims94}
+	\end{description}
+\end{frame}
+
+\begin{frame}[t]{{De ALife aux systèmes multi-agents :} émergence}
+	\vspace{-.25cm}
+	\begin{columns}
+		\begin{column}{.5\linewidth}
+			\smaller
+			\begin{itemize}
+			\item Populations de programmes simples \\
+				$\Rightarrow$ \Emph{aucun contrôleur central}
+			\item Chaque entité réagit à sa situation locale et aux autres
+			\item Aucune règle codée ne dicte le comportement global : tout comportement de niveau supérieur est dit \emph{émergent}
+			\end{itemize}
+		\end{column}
+		\begin{column}{.5\linewidth}
+			\hiconbox*{\smaller Les SMA sont l'approche informatique naturelle pour la simulation ALife}{info-icon}
+		\end{column}
+	\end{columns}
+	\vspace{.25cm}
+	\begin{center}
+		\includegraphics[width=.7\linewidth]{emergence_fr}
+	\end{center}
+\end{frame}
+
+\end{graphicspathcontext}
+
+\endinput
